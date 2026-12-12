@@ -5,5 +5,5 @@
  * For production, replace chatApiUrl with your deployed backend URL.
  */
 window.PORTFOLIO_CONFIG = Object.freeze({
-  chatApiUrl: "http://127.0.0.1:8000/api/chat"
+  chatApiUrl: "https://nitish-portfolio-api.onrender.com/api/chat"
 });
