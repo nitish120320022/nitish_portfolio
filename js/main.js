@@ -30,6 +30,20 @@
     link.addEventListener("click", closeNavigation);
   });
 
+  // Close mobile navigation when clicking outside the menu.
+  document.addEventListener("pointerdown", (event) => {
+    const isOpen = nav?.classList.contains("is-open");
+
+    if (!isOpen || !nav || !navToggle) return;
+
+    const clickedInsideMenu = nav.contains(event.target);
+    const clickedToggle = navToggle.contains(event.target);
+
+    if (!clickedInsideMenu && !clickedToggle) {
+      closeNavigation();
+    }
+  });
+
   document.addEventListener("keydown", (event) => {
     if (event.key === "Escape") closeNavigation();
   });
