@@ -141,7 +141,7 @@
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ messages: history.slice(-12) }),
-        signal: AbortSignal.timeout(45000)
+        signal: AbortSignal.timeout(120000)
       });
 
       const payload = await response.json().catch(() => ({}));
