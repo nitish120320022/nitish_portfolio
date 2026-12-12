@@ -1,0 +1,102 @@
+
+# ==========================================
+# PYTHON
+# ==========================================
+
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python packaging
+build/
+dist/
+*.egg-info/
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+
+# ==========================================
+# ENVIRONMENT VARIABLES & SECRETS
+# ==========================================
+
+.env
+.env.*
+!.env.example
+!.env.example.*
+
+# ==========================================
+# LOGS
+# ==========================================
+
+*.log
+logs/
+backend/logs/
+
+# ==========================================
+# IDE & EDITORS
+# ==========================================
+
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ==========================================
+# OPERATING SYSTEM
+# ==========================================
+
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ==========================================
+# NODE.JS (IF USED)
+# ==========================================
+
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# ==========================================
+# DATABASE & TEMPORARY FILES
+# ==========================================
+
+*.sqlite3
+*.db
+*.tmp
+*.bak
+
+# ==========================================
+# ENVIRONMENT / CACHE
+# ==========================================
+
+.cache/
+.pyre/
+.mypy_cache/
+.ruff_cache/
+```
+
+# Python virtual environments and bundled environments
+.venv/
+venv/
+**/.porfolio/
+**/.venv/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
