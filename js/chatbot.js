@@ -8,6 +8,11 @@
   const form = document.getElementById("chat-form");
   const input = document.getElementById("chat-input");
   const sendButton = document.getElementById("chat-send");
+  const micButton = document.getElementById("chat-mic");
+
+  let recognition = null;
+  let isListening = false;
+  let speechBaseText = "";
   const messagesEl = document.getElementById("chat-messages");
   const intro = document.getElementById("chat-intro");
 
@@ -115,6 +120,144 @@
     input.style.height = "auto";
     input.style.height = `${Math.min(input.scrollHeight, 100)}px`;
   };
+
+  // =====================================
+  // SPEECH TO TEXT
+  // =====================================
+
+  const SpeechRecognition =
+      window.SpeechRecognition ||
+      window.webkitSpeechRecognition;
+
+  if (SpeechRecognition && micButton) {
+
+      recognition = new SpeechRecognition();
+
+      recognition.lang = "en-IN";
+      recognition.continuous = false;
+      recognition.interimResults = true;
+
+      recognition.onstart = () => {
+
+          isListening = true;
+
+          micButton.classList.add("is-listening");
+
+          micButton.setAttribute(
+              "aria-label",
+              "Stop voice input"
+          );
+
+          micButton.title = "Listening... Click to stop";
+
+      };
+
+      recognition.onresult = (event) => {
+
+          let finalTranscript = "";
+          let interimTranscript = "";
+
+          for (let i = 0; i < event.results.length; i++) {
+
+              const transcript =
+                  event.results[i][0].transcript;
+
+              if (event.results[i].isFinal) {
+                  finalTranscript += transcript;
+              } else {
+                  interimTranscript += transcript;
+              }
+
+          }
+
+          const separator = speechBaseText ? " " : "";
+
+          input.value =
+              speechBaseText +
+              separator +
+              finalTranscript +
+              interimTranscript;
+
+          resizeInput();
+
+      };
+
+      recognition.onerror = (event) => {
+
+          console.error(
+              "Speech recognition error:",
+              event.error
+          );
+
+          if (event.error === "not-allowed") {
+              micButton.title =
+                  "Microphone permission denied. Allow microphone access.";
+          } else if (event.error === "no-speech") {
+              micButton.title =
+                  "No speech detected. Try again.";
+          } else {
+              micButton.title =
+                  "Voice input failed. Please try again.";
+          }
+
+      };
+
+      recognition.onend = () => {
+
+          isListening = false;
+
+          micButton.classList.remove("is-listening");
+
+          micButton.setAttribute(
+              "aria-label",
+              "Start voice input"
+          );
+
+          micButton.title = "Speak your message";
+
+          resizeInput();
+
+          input.focus();
+
+      };
+
+      micButton.addEventListener("click", () => {
+
+          if (!recognition) return;
+
+          if (isListening) {
+
+              recognition.stop();
+
+              return;
+
+          }
+
+          speechBaseText = input.value.trim();
+
+          try {
+
+              recognition.start();
+
+          } catch (error) {
+
+              console.error(
+                  "Could not start microphone:",
+                  error
+              );
+
+          }
+
+      });
+
+  } else if (micButton) {
+
+      micButton.disabled = true;
+
+      micButton.title =
+          "Speech recognition is not supported in this browser.";
+
+  }
 
   const sendMessage = async (rawText) => {
     const text = rawText.trim();

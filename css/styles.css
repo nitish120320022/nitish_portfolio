@@ -1555,3 +1555,295 @@ button { color: inherit; }
         width: clamp(230px, 30vw, 310px);
     }
 }
+
+/* =====================================
+   CHATBOT MICROPHONE BUTTON
+===================================== */
+
+.chat-mic {
+
+    width: 42px;
+    height: 42px;
+
+    min-width: 42px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 12px;
+
+    border: 1px solid rgba(91, 220, 218, 0.25);
+
+    background: rgba(91, 220, 218, 0.08);
+
+    color: #5bdcda;
+
+    font-size: 19px;
+
+    cursor: pointer;
+
+    transition: all 0.25s ease;
+
+}
+
+.chat-mic:hover {
+
+    background: rgba(91, 220, 218, 0.18);
+
+    transform: translateY(-2px);
+
+}
+
+.chat-mic:disabled {
+
+    opacity: 0.4;
+
+    cursor: not-allowed;
+
+}
+
+/* Microphone active state */
+
+.chat-mic.is-listening {
+
+    background: rgba(255, 75, 75, 0.15);
+
+    border-color: #ff5555;
+
+    color: #ff5555;
+
+    animation: micPulse 1.2s infinite;
+
+}
+
+@keyframes micPulse {
+
+    0% {
+        box-shadow: 0 0 0 0 rgba(255, 85, 85, 0.5);
+    }
+
+    70% {
+        box-shadow: 0 0 0 9px rgba(255, 85, 85, 0);
+    }
+
+    100% {
+        box-shadow: 0 0 0 0 rgba(255, 85, 85, 0);
+    }
+
+}
+
+
+/* ==========================================
+   CHATBOT INPUT - CLEAN PROFESSIONAL LAYOUT
+========================================== */
+
+.chat-form {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) 42px 42px;
+    grid-template-rows: auto auto;
+    align-items: center;
+    gap: 10px;
+    padding: 14px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.chat-form textarea {
+    grid-column: 1;
+    grid-row: 1;
+
+    width: 100%;
+    min-width: 0;
+    height: 42px;
+    min-height: 42px;
+    max-height: 100px;
+
+    box-sizing: border-box;
+    resize: none;
+
+    padding: 11px 13px;
+    margin: 0;
+
+    border-radius: 12px;
+}
+
+.chat-mic,
+.chat-send {
+    grid-row: 1;
+
+    width: 42px;
+    height: 42px;
+    min-width: 42px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 0;
+    margin: 0;
+
+    border-radius: 12px;
+    cursor: pointer;
+}
+
+.chat-mic {
+    grid-column: 2;
+}
+
+.chat-send {
+    grid-column: 3;
+}
+
+.chat-disclaimer {
+    grid-column: 1 / -1;
+    grid-row: 2;
+
+    width: 100%;
+    margin: 0;
+
+    text-align: center;
+    font-size: 10px;
+    line-height: 1.4;
+    opacity: 0.65;
+}
+
+/* Microphone active animation */
+
+.chat-mic.is-listening {
+    background: rgba(255, 75, 75, 0.15);
+    border-color: #ff5555;
+    color: #ff5555;
+}
+
+/* Mobile adjustments */
+
+@media (max-width: 480px) {
+    .chat-form {
+        gap: 7px;
+        padding: 12px;
+        grid-template-columns: minmax(0, 1fr) 40px 40px;
+    }
+
+    .chat-mic,
+    .chat-send {
+        width: 40px;
+        height: 40px;
+        min-width: 40px;
+    }
+}
+
+
+/* =====================================
+   FINAL CHATBOT INPUT ALIGNMENT FIX
+===================================== */
+
+.chat-form {
+    position: relative !important;
+
+    display: grid !important;
+
+    grid-template-columns: minmax(0, 1fr) 42px 42px;
+    grid-template-rows: 42px auto;
+
+    align-items: center;
+    column-gap: 10px;
+    row-gap: 10px;
+
+    width: 100%;
+    height: auto !important;
+    min-height: 0 !important;
+
+    padding: 14px !important;
+    box-sizing: border-box;
+}
+
+/* Text input */
+
+.chat-form textarea {
+    grid-column: 1;
+    grid-row: 1;
+
+    width: 100%;
+    height: 42px;
+    min-height: 42px;
+    max-height: 100px;
+
+    margin: 0 !important;
+    box-sizing: border-box;
+}
+
+/* Microphone */
+
+.chat-form .chat-mic {
+    grid-column: 2;
+    grid-row: 1;
+
+    width: 42px;
+    height: 42px;
+    min-width: 42px;
+
+    margin: 0 !important;
+}
+
+/* Send button */
+
+.chat-form .chat-send {
+    grid-column: 3;
+    grid-row: 1;
+
+    width: 42px;
+    height: 42px;
+    min-width: 42px;
+
+    margin: 0 !important;
+}
+
+/* Disclaimer - critical fix */
+
+.chat-form .chat-disclaimer {
+    position: static !important;
+
+    grid-column: 1 / -1;
+    grid-row: 2;
+
+    display: block !important;
+
+    width: 100%;
+    height: auto !important;
+    min-height: 0 !important;
+
+    margin: 0 !important;
+    padding: 0 4px 2px !important;
+
+    transform: none !important;
+
+    text-align: center;
+    font-size: 10px;
+    line-height: 1.5;
+
+    white-space: normal;
+    overflow: visible;
+    opacity: 0.65;
+
+    box-sizing: border-box;
+}
+
+/* Mobile */
+
+@media (max-width: 480px) {
+
+    .chat-form {
+        grid-template-columns: minmax(0, 1fr) 40px 40px;
+        column-gap: 7px;
+        padding: 12px !important;
+    }
+
+    .chat-form .chat-mic,
+    .chat-form .chat-send {
+        width: 40px;
+        height: 40px;
+        min-width: 40px;
+    }
+
+}
