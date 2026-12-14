@@ -152,13 +152,17 @@ async def chat(body: ChatRequest, request: Request):
         for message in body.messages[-12:]
     ])
 
+    
     request_body = {
         "model": NVIDIA_MODEL,
         "messages": messages,
         "temperature": 0.2,
         "top_p": 0.95,
         "max_tokens": MAX_OUTPUT_TOKENS,
-        "stream": False
+        "stream": False,
+        "chat_template_kwargs": {
+            "enable_thinking": False
+        }
     }
 
     timeout = httpx.Timeout(60.0, connect=10.0)
@@ -201,8 +205,9 @@ async def chat(body: ChatRequest, request: Request):
 
     except httpx.HTTPStatusError as exc:
         logger.error(
-            "NVIDIA API returned HTTP %s",
-            exc.response.status_code
+            "NVIDIA API Error | Status: %s | Response: %s",
+            exc.response.status_code,
+            exc.response.text[:3000]
         )
 
         raise HTTPException(

@@ -1,9 +1,18 @@
+
 /*
- * Public frontend configuration only.
- * Never place API keys, provider secrets, or private credentials in this file.
- * For local development, the FastAPI service runs at 127.0.0.1:8000.
- * For production, replace chatApiUrl with your deployed backend URL.
+ * Portfolio API configuration
+ * Local development: localhost FastAPI
+ * Production: Render FastAPI
  */
+
+const isLocalDevelopment = [
+    "localhost",
+    "127.0.0.1",
+    "0.0.0.0"
+].includes(window.location.hostname);
+
 window.PORTFOLIO_CONFIG = Object.freeze({
-  chatApiUrl: "https://nitish-portfolio-api.onrender.com/api/chat"
+    chatApiUrl: isLocalDevelopment
+        ? "http://127.0.0.1:8000/api/chat"
+        : "https://nitish-portfolio-api.onrender.com/api/chat"
 });
