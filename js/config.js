@@ -13,5 +13,6 @@ const isLocalDevelopment = [
 
 window.PORTFOLIO_CONFIG = Object.freeze({
     chatApiUrl: isLocalDevelopment
-        "https://nitish-portfolio-api.onrender.com/api/chat"
+        ? "http://127.0.0.1:8000/api/chat"
+        : "https://nitish-portfolio-api.onrender.com/api/chat"
 });
