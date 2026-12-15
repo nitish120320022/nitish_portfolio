@@ -1,0 +1,21 @@
+/*
+ * NAVBAR PINNING FIX
+ * Load this stylesheet after all existing portfolio and animation stylesheets.
+ */
+.site-header {
+  position: sticky !important;
+  top: 0 !important;
+  z-index: 1000 !important;
+  width: 100%;
+  align-self: stretch;
+}
+
+/* Keep anchor destinations visible below the pinned header. */
+html {
+  scroll-padding-top: 90px;
+}
+
+/* Keep the mobile navigation panel above page content. */
+.site-header .primary-nav {
+  z-index: 1001;
+}
