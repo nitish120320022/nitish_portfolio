@@ -1847,3 +1847,209 @@ button { color: inherit; }
     }
 
 }
+
+
+/* =========================================================
+   FINLENS AI — FEATURED PROJECT STYLING
+   ========================================================= */
+
+.finlens-project {
+  border-color: rgba(102, 228, 223, 0.28);
+}
+
+.finlens-featured-label {
+  display: inline-block;
+  margin: 0 0 12px;
+  padding: 6px 11px;
+  border: 1px solid rgba(102, 228, 223, 0.25);
+  border-radius: 6px;
+  background: rgba(102, 228, 223, 0.08);
+  color: var(--cyan);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+}
+
+.finlens-subtitle {
+  margin: -3px 0 14px;
+  color: var(--cyan);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+}
+
+.finlens-metrics {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin: 23px 0 13px;
+}
+
+.finlens-metric {
+  padding: 18px;
+  border: 1px solid rgba(102, 228, 223, 0.16);
+  border-radius: 12px;
+  background: rgba(102, 228, 223, 0.045);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.finlens-metric strong {
+  color: var(--mint);
+  font-family: var(--font-display);
+  font-size: clamp(24px, 3vw, 34px);
+  font-weight: 700;
+  letter-spacing: -0.04em;
+}
+
+.finlens-metric span {
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.finlens-disclaimer {
+  margin: 0 0 17px;
+  color: var(--subtle);
+  font-size: 10px;
+  line-height: 1.7;
+}
+
+/* ==========================================================================
+   FINLENS AI — PROJECT RESOURCE CARDS
+   Scoped to this project so other project-card styles remain untouched.
+   ========================================================================== */
+
+#projects .finlens-project .finlens-resource-section {
+  display: block;
+  width: 100%;
+  margin-top: 24px;
+  padding-top: 20px;
+  border-top: 1px solid var(--line);
+}
+
+#projects .finlens-project .finlens-resource-heading {
+  margin: 0 0 13px;
+  color: var(--cyan);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.17em;
+  line-height: 1.4;
+}
+
+#projects .finlens-project .finlens-resource-grid {
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  align-items: stretch;
+  gap: 12px !important;
+  width: 100%;
+  min-width: 0;
+}
+
+#projects .finlens-project a.finlens-resource-card {
+  display: grid !important;
+  grid-template-columns: 38px minmax(0, 1fr) 16px;
+  align-items: center;
+  gap: 11px;
+  min-width: 0;
+  min-height: 78px;
+  margin: 0;
+  padding: 13px 14px !important;
+  border: 1px solid rgba(102, 228, 223, 0.18) !important;
+  border-radius: 11px !important;
+  background: rgba(102, 228, 223, 0.045) !important;
+  color: var(--text) !important;
+  text-decoration: none !important;
+  white-space: normal;
+  transition:
+    background 0.22s ease,
+    border-color 0.22s ease,
+    transform 0.22s ease,
+    box-shadow 0.22s ease;
+}
+
+#projects .finlens-project a.finlens-resource-card:hover {
+  border-color: rgba(102, 228, 223, 0.48) !important;
+  background: rgba(102, 228, 223, 0.085) !important;
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.14);
+  transform: translateY(-2px);
+}
+
+#projects .finlens-project .finlens-resource-icon {
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  border: 1px solid rgba(102, 228, 223, 0.22);
+  border-radius: 10px;
+  background: rgba(102, 228, 223, 0.09);
+  color: var(--cyan);
+  font-family: var(--font-display);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+}
+
+#projects .finlens-project .finlens-resource-info {
+  display: flex !important;
+  flex-direction: column;
+  min-width: 0;
+  gap: 4px;
+  line-height: 1.35;
+}
+
+#projects .finlens-project .finlens-resource-info strong {
+  display: block;
+  margin: 0;
+  color: #e4f2f7;
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+
+#projects .finlens-project .finlens-resource-info small {
+  display: block;
+  margin: 0;
+  color: var(--muted);
+  font-size: 9px;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+
+#projects .finlens-project .finlens-resource-arrow {
+  display: block;
+  align-self: start;
+  justify-self: end;
+  color: var(--cyan);
+  font-size: 16px;
+  line-height: 1;
+  transition: transform 0.22s ease;
+}
+
+#projects .finlens-project a.finlens-resource-card:hover .finlens-resource-arrow {
+  transform: translate(2px, -2px);
+}
+
+#projects .finlens-project a.finlens-resource-card:focus-visible {
+  outline: 2px solid var(--cyan);
+  outline-offset: 3px;
+}
+
+/* Tablet: give the three resource cards more breathing room. */
+@media (max-width: 900px) {
+  #projects .finlens-project .finlens-resource-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+}
+
+/* Mobile: stack resource cards for readable descriptions. */
+@media (max-width: 600px) {
+  #projects .finlens-project .finlens-resource-grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  #projects .finlens-project a.finlens-resource-card {
+    min-height: 70px;
+  }
+}

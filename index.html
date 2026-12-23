@@ -6,18 +6,22 @@
   <meta name="theme-color" content="#07111f">
   <meta name="description" content="Nitish Nama — Data Scientist and AI/ML Engineer building production-ready machine learning and generative AI systems.">
   <meta name="author" content="Nitish Nama">
-  <meta property="og:title" content="Nitish Nama | Data Scientist & AI/ML Engineer">
-  <meta property="og:description" content="Explore projects and experience across Data Science, AI/ML, GenAI, RAG, forecasting, and MLOps.">
+<!-- SEO Meta Description -->
+<meta name="description" content="Portfolio of Nitish Nama, Data Scientist and AI/ML Engineer building Generative AI, RAG systems, financial document intelligence, LLM fine-tuning and production machine learning applications.">
+
+<!-- Open Graph Description for Social Sharing -->
+<meta property="og:description" content="Explore AI/ML projects, Qwen3.5 model adaptation, FinLens AI, financial document intelligence, RAG, time-series forecasting and production AI engineering.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://nitish120320022.github.io/portfolio_website/">
   <link rel="icon" type="image/png" href="assets/images/logo.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/styles.css">
+  <!-- Load supporting styles first; keep the main stylesheet last so its component rules win. -->
   <link rel="stylesheet" href="css/immersive.css">
   <link rel="stylesheet" href="css/navbar-fix.css">
-  <title>Nitish Nama | Data Scientist & AI/ML Engineer</title>
+  <link rel="stylesheet" href="css/styles.css?v=20261223-finlens-resources">
+  <title>Nitish Nama | Data Scientist, AI/ML & GenAI Engineer</title>
   <script src="js/config.js" defer></script>
   <script src="js/main.js" defer></script>
   <script src="js/immersive.js" defer></script>
@@ -95,15 +99,54 @@
           <h2 id="about-title">Engineering intelligence<br><span>with purpose.</span></h2>
         </div>
         <div class="about-layout">
-          <div class="about-lead reveal">
-            <p>I'm a <strong>Data Scientist</strong> with around <strong>3 years of experience</strong> building and deploying production-grade AI/ML and Generative AI solutions across financial document intelligence, research automation, time-series forecasting, NLP, and enterprise AI applications.</p>
-          </div>
-          <div class="about-body reveal">
-            <p>My current focus is on LLM-powered systems and RAG pipelines that transform unstructured documents into reliable, searchable, and actionable information. My work spans document parsing, classification, information extraction, metadata enrichment, semantic search, embeddings, vector databases, reranking, and retrieval optimization.</p>
-            <p>I have also developed end-to-end document intelligence and automation pipelines, including email-to-document processing, automated email and document classification, attachment processing, secure document storage, and downstream AI processing.</p>
-            <p>Previously, I worked on machine learning and time-series forecasting solutions, including Temporal Fusion Transformer (TFT) models for demand forecasting, alongside MLOps practices, CI/CD pipelines, Docker, MLflow, Kubernetes, FastAPI, and Microsoft Azure.</p>
-          </div>
-        </div>
+  <div class="about-lead reveal">
+    <p>
+      I'm a <strong>Data Scientist</strong> with around
+      <strong>3 years of experience</strong> building and deploying
+      production-grade AI/ML and Generative AI solutions across
+      financial document intelligence, research automation,
+      time-series forecasting, NLP, and enterprise AI applications.
+    </p>
+  </div>
+
+  <div class="about-body reveal">
+
+    <p>
+      My current focus is on LLM-powered systems and RAG pipelines
+      that transform unstructured documents into reliable,
+      searchable, and actionable information. My work spans
+      document parsing, classification, information extraction,
+      metadata enrichment, semantic search, embeddings,
+      vector databases, reranking, and retrieval optimization.
+      I have also independently developed <strong>FinLens AI</strong>,
+      a financial risk intelligence model adapted from Qwen3.5-4B
+      using Supervised Fine-Tuning (SFT) and LoRA. It analyzes
+      financial statement excerpts across eight risk categories
+      and generates structured, evidence-grounded assessments.
+      On an independently authored 80-example synthetic benchmark,
+      FinLens AI v2 achieved 82.07% category Macro-F1 and 83.75%
+      category accuracy. These preliminary results are
+      benchmark-specific and require further real-world validation.
+    </p>
+
+    <p>
+      I have also developed end-to-end document intelligence
+      and automation pipelines, including email-to-document
+      processing, automated email and document classification,
+      attachment processing, secure document storage, and
+      downstream AI processing.
+    </p>
+
+    <p>
+      Previously, I worked on machine learning and time-series
+      forecasting solutions, including Temporal Fusion Transformer
+      (TFT) models for demand forecasting. My production engineering
+      experience includes MLOps practices, CI/CD pipelines, Docker,
+      MLflow, Kubernetes, FastAPI, and Microsoft Azure.
+    </p>
+
+  </div>
+</div>
         <div class="focus-panel reveal">
           <div class="focus-panel-heading"><span class="section-kicker">CORE FOCUS</span><span class="focus-count">12 AREAS</span></div>
           <div class="focus-grid">
@@ -113,6 +156,7 @@
             <span>NLP & Information Extraction</span>
             <span>Semantic Search & Vector Databases</span>
             <span>Document Processing & Classification</span>
+            <span>LLM Fine-Tuning & Model Adaptation</span>
             <span>Time-Series Forecasting & TFT</span>
             <span>Machine Learning & Deep Learning</span>
             <span>MLOps & Model Deployment</span>
@@ -186,6 +230,7 @@
         <p>
           Large Language Models (LLMs),
           Retrieval-Augmented Generation (RAG),
+          Supervised Fine-Tuning (SFT), LoRA
           LangChain, Prompt Engineering,
           Hugging Face Transformers
         </p>
@@ -247,8 +292,131 @@
           <p class="section-description">A selection of applied AI, forecasting, cloud, and automation work.</p>
         </div>
         <div class="projects-grid">
+
+<!-- 01. FinLens AI — Featured Independent Project -->
+<article class="project-card project-card-featured project-card-wide reveal finlens-project">
+
+  <div class="project-topline">
+    <span class="project-number">
+      01 / LLM FINE-TUNING & FINANCIAL AI
+    </span>
+    <span class="project-symbol">✳</span>
+  </div>
+
+  <p class="finlens-featured-label">FEATURED PROJECT</p>
+
+  <h3>FinLens AI</h3>
+
+  <p class="finlens-subtitle">
+    Adaptive Financial Risk Intelligence
+  </p>
+
+  <p class="project-description">
+    An experimental financial risk intelligence model adapted
+    from Qwen3.5-4B using Supervised Fine-Tuning (SFT) and LoRA.
+    It analyzes financial statement excerpts across eight risk
+    categories and generates structured JSON assessments
+    containing severity, supporting evidence, explanations,
+    and evidence-sufficiency decisions.
+  </p>
+
+  <!-- Benchmark metrics -->
+  <div class="finlens-metrics">
+
+    <div class="finlens-metric">
+      <strong>82.07%</strong>
+      <span>Category Macro-F1</span>
+    </div>
+
+    <div class="finlens-metric">
+      <strong>83.75%</strong>
+      <span>Category Accuracy</span>
+    </div>
+
+  </div>
+
+  <p class="finlens-disclaimer">
+    Independent 80-example synthetic benchmark.
+    Paired comparisons did not establish statistical
+    significance at the conventional 5% level.
+    Schema and output-invariant validity: 78/80.
+  </p>
+
+  <p class="project-role">
+    Independent Project · Adaptive Intelligence Challenge
+    (Adaption / HackCulture)
+  </p>
+
+  <!-- Technologies -->
+  <div class="tag-list">
+    <span>Python</span>
+    <span>Qwen3.5-4B</span>
+    <span>SFT</span>
+    <span>LoRA</span>
+    <span>Adaption</span>
+    <span>Hugging Face</span>
+    <span>Kaggle</span>
+    <span>Structured JSON</span>
+    <span>Financial NLP</span>
+  </div>
+
+  <!-- External project links -->
+  <div class="finlens-resource-section">
+  <p class="finlens-resource-heading">PROJECT RESOURCES</p>
+
+  <div class="finlens-resource-grid">
+
+    <a class="finlens-resource-card"
+       href="https://github.com/nitish120320022/FinLens-AI"
+       target="_blank"
+       rel="noopener noreferrer">
+
+      <span class="finlens-resource-icon">GH</span>
+
+      <span class="finlens-resource-info">
+        <strong>GitHub Repository</strong>
+        <small>Source code, evaluation & documentation</small>
+      </span>
+
+      <span class="finlens-resource-arrow">↗</span>
+    </a>
+
+    <a class="finlens-resource-card"
+       href="https://huggingface.co/nitishnama1203/finlens-ai-adaptive-financial-risk-v2"
+       target="_blank"
+       rel="noopener noreferrer">
+
+      <span class="finlens-resource-icon">HF</span>
+
+      <span class="finlens-resource-info">
+        <strong>Hugging Face</strong>
+        <small>Fine-tuned model & LoRA adapter</small>
+      </span>
+
+      <span class="finlens-resource-arrow">↗</span>
+    </a>
+
+    <a class="finlens-resource-card"
+       href="https://www.kaggle.com/models/nitishnama/finlens-ai"
+       target="_blank"
+       rel="noopener noreferrer">
+
+      <span class="finlens-resource-icon">KG</span>
+
+      <span class="finlens-resource-info">
+        <strong>Kaggle Model</strong>
+        <small>Published model versions</small>
+      </span>
+
+      <span class="finlens-resource-arrow">↗</span>
+    </a>
+
+  </div>
+</div>
+
+</article>
           <article class="project-card project-card-featured reveal">
-            <div class="project-topline"><span class="project-number">01 / FORECASTING</span><span class="project-symbol">↗</span></div>
+            <div class="project-topline"><span class="project-number">02 / FORECASTING</span><span class="project-symbol">↗</span></div>
             <h3>Forecasting Platform</h3>
             <p class="project-description">Enterprise-grade time-series forecasting platform for renewable energy.</p>
             <ul class="project-highlights"><li><strong>94%</strong> forecast accuracy</li><li><strong>30%</strong> lower inference latency</li></ul>
@@ -256,7 +424,7 @@
             <div class="tag-list"><span>Python</span><span>Temporal Fusion Transformer</span><span>DeepMC</span><span>Azure ML</span><span>Azure AD</span><span>MLflow</span><span>Docker</span><span>CI/CD</span></div>
           </article>
           <article class="project-card reveal">
-            <div class="project-topline"><span class="project-number">02 / DEVOPS</span><span class="project-symbol">⌘</span></div>
+            <div class="project-topline"><span class="project-number">03 / DEVOPS</span><span class="project-symbol">⌘</span></div>
             <h3>CI/CD & DevOps Pipelines</h3>
             <p class="project-description">Secure DevOps pipelines for private Azure App Services.</p>
             <ul class="project-highlights"><li><strong>100%</strong> automated deployments</li><li><strong>0</strong> public endpoint exposure</li></ul>
@@ -264,7 +432,7 @@
             <div class="tag-list"><span>Azure DevOps</span><span>Azure App Service</span><span>Azure Key Vault</span><span>Private Endpoints</span><span>Docker</span><span>Git</span></div>
           </article>
           <article class="project-card reveal">
-            <div class="project-topline"><span class="project-number">03 / MLOPS</span><span class="project-symbol">⌁</span></div>
+            <div class="project-topline"><span class="project-number">04 / MLOPS</span><span class="project-symbol">⌁</span></div>
             <h3>Databricks ML Pipeline</h3>
             <p class="project-description">Automated machine learning training and scoring pipelines on Databricks.</p>
             <ul class="project-highlights"><li><strong>40%</strong> reduction in training time</li><li><strong>2×</strong> experiment reproducibility</li></ul>
@@ -272,7 +440,7 @@
             <div class="tag-list"><span>Databricks</span><span>Delta Lake</span><span>PySpark</span><span>Python</span><span>MLflow</span><span>Azure Blob</span></div>
           </article>
           <article class="project-card reveal">
-            <div class="project-topline"><span class="project-number">04 / MACHINE LEARNING</span><span class="project-symbol">◎</span></div>
+            <div class="project-topline"><span class="project-number">05 / MACHINE LEARNING</span><span class="project-symbol">◎</span></div>
             <h3>Anomaly Detection System</h3>
             <p class="project-description">Real-time anomaly detection with alerting dashboards.</p>
             <ul class="project-highlights"><li><strong>95%</strong> precision</li><li><strong>40%</strong> fewer false alerts</li></ul>
@@ -280,7 +448,7 @@
             <div class="tag-list"><span>Python</span><span>Scikit-learn</span><span>Isolation Forest</span><span>Plotly</span><span>FastAPI</span></div>
           </article>
           <article class="project-card reveal">
-            <div class="project-topline"><span class="project-number">05 / CONVERSATIONAL AI</span><span class="project-symbol">◌</span></div>
+            <div class="project-topline"><span class="project-number">06 / CONVERSATIONAL AI</span><span class="project-symbol">◌</span></div>
             <h3>AI Chatbot Platform</h3>
             <p class="project-description">Event-driven chatbot system using Azure Event Hub.</p>
             <ul class="project-highlights"><li><strong>300+</strong> concurrent messages tested</li><li><strong>Near</strong> real-time processing</li></ul>
@@ -288,7 +456,7 @@
             <div class="tag-list"><span>Django REST</span><span>Azure Event Hub</span><span>Kafka</span><span>WebSockets</span><span>Docker</span><span>OpenAI</span></div>
           </article>
           <article class="project-card reveal">
-            <div class="project-topline"><span class="project-number">06 / FORECASTING & PRICING</span><span class="project-symbol">⌁</span></div>
+            <div class="project-topline"><span class="project-number">07 / FORECASTING & PRICING</span><span class="project-symbol">⌁</span></div>
             <h3>Tour Demand Forecasting & Dynamic Pricing</h3>
             <p class="project-description">Integrated forecasting pipeline combining tour bookings with external market signals to support demand and pricing optimization.</p>
             <ul class="project-highlights"><li><strong>Multi-source</strong> demand intelligence</li><li><strong>Hybrid ML</strong> forecasting pipeline</li></ul>
@@ -296,7 +464,7 @@
             <div class="tag-list"><span>Python</span><span>XGBoost</span><span>Temporal Fusion Transformer</span><span>Time Series Forecasting</span><span>Feature Engineering</span><span>Dynamic Pricing</span><span>Pandas</span></div>
           </article>
           <article class="project-card project-card-wide reveal">
-            <div class="project-topline"><span class="project-number">07 / GENERATIVE AI & DOCUMENT INTELLIGENCE</span><span class="project-symbol">✳</span></div>
+            <div class="project-topline"><span class="project-number">08 / GENERATIVE AI & DOCUMENT INTELLIGENCE</span><span class="project-symbol">✳</span></div>
             <h3>Financial Research & Document Intelligence Platform</h3>
             <p class="project-description">LLM-powered RAG platform for financial research, automated document processing, and semantic retrieval across complex financial reports and research materials.</p>
             <ul class="project-highlights"><li><strong>End-to-end</strong> document intelligence pipeline</li><li><strong>RAG-powered</strong> financial research automation</li></ul>
